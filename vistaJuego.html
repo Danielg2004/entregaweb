@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RAGE BATTLE</title>
+    <link rel="stylesheet" href="es.css" />
+    <script defer src="back_juego.js"></script>
+  </head>
+  <body>
+    <div class="contenedor">
+      <h1>RAGE BATTLE</h1>
+
+      <div class="tablero">
+        <div class="jugador" id="j1">
+          <h2>Jugador 1</h2>
+          <div class="vida"><span id="vida1">1000</span> / 1000</div>
+        </div>
+
+        <div class="jugador" id="j2">
+          <h2>Jugador 2</h2>
+          <div class="vida"><span id="vida2">1000</span> / 1000</div>
+        </div>
+      </div>
+
+      <div class="turno">
+        <button id="btnTurno">Decidir turno (1-2)</button>
+        <span id="textoTurno">Turno: —</span>
+      </div>
+
+      <div class="armas">
+        <h3>El jugador del turno elige un arma:</h3>
+        <button class="arma" data-dmg="20">Arma 1 (20)</button>
+        <button class="arma" data-dmg="15">Arma 2 (15)</button>
+        <button class="arma" data-dmg="40">Arma 3 (40)</button>
+        <button class="arma" data-dmg="30">Arma 4 (30)</button>
+      </div>
+
+      <div id="log" class="log"></div>
+
+      <div class="controles">
+        <button id="reiniciar">Reiniciar</button>
+      </div>
+    </div>
+  </body>
+</html>
